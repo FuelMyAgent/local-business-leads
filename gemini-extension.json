@@ -1,11 +1,11 @@
 {
   "name": "local-business-leads",
-  "version": "1.2.0",
-  "description": "Build local business lead lists from your AI agent: any niche and city from Google Maps, plus Yellow Pages US and Canada, BBB ratings, and dentist, contractor, HVAC and restaurant lists with phones, websites, hours, ratings and business emails. Dedupe, validate emails and export CSV. Pay per record on your Apify account.",
+  "version": "1.3.0",
+  "description": "Build local business lead lists from your AI agent: any niche and city from Google Maps, plus Yellow Pages (US, CA, AU), Gelbe Seiten, Yelp, BBB ratings, and dentist, contractor, HVAC, law firm, real estate, car dealer and restaurant lists with phones, websites, ratings and emails. Dedupe, validate emails and export CSV. Pay per record on your Apify account.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "business-leads": {
-      "url": "https://mcp.apify.com/?tools=muhammadafzal/google-maps-scraper,muhammadafzal/contractor-lead-scraper,muhammadafzal/worldwide-dentist-scraper,muhammadafzal/google-maps-restaurant-scraper,muhammadafzal/yellow-pages-us-scraper,muhammadafzal/yellow-pages-ca-scraper,muhammadafzal/bbb-business-scraper,muhammadafzal/email-address-validator",
+      "url": "https://mcp.apify.com/?tools=muhammadafzal/google-maps-scraper,muhammadafzal/contractor-lead-scraper,muhammadafzal/worldwide-dentist-scraper,muhammadafzal/google-maps-restaurant-scraper,muhammadafzal/yellow-pages-us-scraper,muhammadafzal/yellow-pages-ca-scraper,muhammadafzal/bbb-business-scraper,muhammadafzal/email-address-validator,muhammadafzal/yellow-pages-au-scraper,muhammadafzal/gelbe-seiten-scraper,muhammadafzal/yelp-scraper,muhammadafzal/auto-dealer-lead-scraper,muhammadafzal/lawyer-lead-scraper,muhammadafzal/realtor-lead-scraper",
       "type": "http",
       "oauth": {
         "enabled": true

@@ -1,7 +1,7 @@
 # Generated copy of the Claude plugin file; edit the original in commands/ or agents/ and regenerate.
-description = "Find local business leads for a niche and place (Google Maps, dentist, contractor, restaurant, Yellow Pages US/CA)"
+description = "Find local business leads for a niche and place (Google Maps, niche lists with emails, Yellow Pages, Gelbe Seiten, Yelp)"
 prompt = '''
 Build a lead list using the `find-business-leads` skill from this plugin for: {{args}}
 
-Work out the niche, place, count (default 20) and whether emails are wanted, route to the right Apify Actor through the business-leads MCP server, estimate the cost and ask first when it is above USD 0.50, run, wait for every run to finish, read the dataset and the summary record, deduplicate, and present one table plus the Apify cost line. If no niche or place was given, ask for them.
+Work out the niche, place, count (default 20) and whether emails are wanted, route to the right Apify Actor through the business-leads MCP server (the dentist, contractor, car dealer, law firm, real estate or restaurant Actor for its niche, Google Maps for everything else or when emails are not needed; Yellow Pages, Gelbe Seiten or Yelp as a second source), estimate the cost and ask first when it is above USD 0.50, run, wait for every run to finish, read the dataset and the summary record, deduplicate, and present one table plus the Apify cost line. If no niche or place was given, ask for them.
 '''

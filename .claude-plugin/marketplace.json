@@ -9,13 +9,15 @@
     {
       "name": "local-business-leads",
       "source": "./",
-      "description": "Local Business Leads: Google Maps, Yellow Pages US and Canada, and BBB inside Claude. Any niche and city, business emails, dedupe, email validation, CSV export. Pay per record on Apify.",
+      "description": "Local Business Leads: Google Maps, Yellow Pages, Gelbe Seiten, Yelp and BBB inside Claude. Any niche and city, business emails, dedupe, email validation, CSV export. Pay per record on Apify.",
       "category": "productivity",
       "tags": [
         "lead generation",
         "local business",
         "google maps",
         "yellow pages",
+        "yelp",
+        "gelbe seiten",
         "bbb",
         "b2b leads",
         "sales",

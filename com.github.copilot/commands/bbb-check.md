@@ -5,4 +5,4 @@ argument-hint: "<company names, websites, phone numbers or bbb.org profile URLs>
 
 Run a trust check using the `business-trust-check` skill from this plugin for: $ARGUMENTS
 
-Look each business up through the BBB Actor on the business-leads MCP server, wait for the run, match rows to the requested businesses, and present the trust table with a verdict per business and the Apify cost line. If the argument is empty, use the shortlist from the current conversation, or ask for one.
+Look each business up through the BBB Actor on the business-leads MCP server, wait for the run, match rows to the requested businesses, add the Yelp rating as the skill describes for businesses with no BBB profile or outside the US and Canada, and present the trust table with a verdict per business and the Apify cost line. If the argument is empty, use the shortlist from the current conversation, or ask for one.

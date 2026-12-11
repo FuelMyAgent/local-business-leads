@@ -1,6 +1,6 @@
 # Local Business Leads: Google Maps, Yellow Pages & BBB inside Claude
 
-Build local business lead lists without leaving Claude. Ask for any business type in any city, region or ZIP code and the plugin returns a table with phone, website, address, opening hours, rating and review count, plus business emails for dentists and contractors. It draws on **Google Maps (any niche, 12 countries), Yellow Pages USA and Canada, BBB profiles**, dedicated dentist, contractor and restaurant lists, and an email validator for cleaning the list before outreach.
+Build local business lead lists without leaving Claude. Ask for any business type in any city, region or ZIP code and the plugin returns a table with phone, website, address, opening hours, rating and review count, plus business emails for dentists, contractors, law firms, real estate agents and car dealers. It draws on **Google Maps (any niche, 12 countries), Yellow Pages USA, Canada and Australia, Gelbe Seiten for Germany, Yelp and BBB profiles**, dedicated dentist, contractor, car dealer, law firm, real estate and restaurant lists, and an email validator for cleaning the list before outreach.
 
 It works in Claude chat, in Cowork and in Claude Code, and the same repository also installs as a native plugin in OpenAI Codex, Gemini CLI, GitHub Copilot, Grok, Cursor, Hermes Agent and OpenCode, with the skills usable in many more agents (see [Other AI agents](#other-ai-agents-codex-gemini-cli-copilot-and-more)). There are no developer accounts to set up and nothing to configure. Lookups run as pay-per-record Apify Actors on your own Apify account, and you only pay for rows that come back.
 
@@ -10,23 +10,35 @@ It works in Claude chat, in Cowork and in Claude Code, and the same repository a
 - "Dentists in Denver and Boulder with emails, as a CSV."
 - "Roofing companies in Tampa with verified emails and social links."
 - "Top-rated sushi restaurants in Austin with their latest reviews."
+- "Family law firms in Denver and Boulder with emails and practice areas."
+- "Real estate brokers in Austin and Phoenix with emails and social links."
+- "Used car dealers in Miami with phone, website and email."
+- "Zahnärzte in Hamburg with phone and email from Gelbe Seiten."
+- "Electricians in Sydney from Yellow Pages Australia."
 - "Give me HVAC companies in Phoenix, then check their BBB ratings."
+- "Compare the Google and Yelp ratings of these five plumbers in Austin."
 - "Here are 400 emails from my CRM export. Which ones bounce?"
 - "Compare what Google Maps and Yellow Pages list for electricians in Boston."
 - "What will it cost to get 500 contractor leads across five Texas cities?"
 
-Claude picks the right source for the niche and country, runs it, waits for the result, removes duplicates and shows one table. When fewer rows come back than you asked for, it tells you why (Google listed fewer places, the free-plan cap, a spending limit).
+Claude picks the right source for the niche and country, runs it, waits for the result, removes duplicates and shows one table. A niche list with emails costs 6 to 12 times more per row than a plain Google Maps list, so for a longer niche list Claude tells you both prices first, and it uses Google Maps when you say you do not need emails. When fewer rows come back than you asked for, it tells you why (the source listed fewer places, a time limit, a spending limit).
 
 ## Sources covered
 
 | Need | Source used | Rows per run | What you get |
 |---|---|---|---|
-| Any business type, cheapest list, 12 countries (US, UK, CA, AU, DE, FR, ES, IT, JP, BR, IN, MX) | Google Maps Scraper | up to 200 per search, several searches per run (20 per run on free Apify plans) | name, phone, website, address, city, postal code, rating, review count, category, hours, claimed flag, map link |
-| Dentists, orthodontists, dental clinics, worldwide | Dentist Leads Scraper | up to 5,000 across several cities | the above plus specialties, practice email from the website, new-patient flag |
-| Plumbers, roofers, electricians, HVAC, general contractors, landscapers, painters, pest control, any custom trade | Contractor Leads Scraper | up to 500 per trade and city | the above plus website emails with a mailbox check, Facebook, Instagram, LinkedIn |
-| Restaurants, cafes, bars, any cuisine | Google Maps Restaurant Scraper | up to 120 per search | the above plus cuisine, price level, menu link, rating breakdown, latest reviews |
-| Second source for the US | Yellow Pages Scraper USA | up to 10,000 | name, phone, email when listed, website, address, categories, services, payment methods, hours, years in business, BBB-accredited flag |
-| Second source for Canada | Yellow Pages Canada Scraper | up to 10,000 | same, with hours, services and social links on request |
+| Any business type, cheapest list, 12 countries (US, UK, CA, AU, DE, FR, ES, IT, JP, BR, IN, MX) | Google Maps Scraper | up to 200 per search, up to 200 searches and 10,000 places per run, same on free Apify plans | name, phone, website, address, city, region, postal code, rating, review count, category, hours, claimed flag, map link |
+| Dentists, orthodontists, dental clinics, worldwide | Dentist Leads Scraper | up to 5,000 across several cities | the above plus specialties and the practice email from the website |
+| Plumbers, roofers, electricians, HVAC, general contractors, landscapers, painters, pest control, HVAC and electrical specialties, any custom trade | Contractor Leads Scraper | up to 500 per trade across up to 50 cities | the above plus website emails with a mailbox check, Facebook, Instagram, LinkedIn, services, license number, service areas |
+| Car dealerships, used car dealers, body shops, parts stores, motorcycle and RV dealers | Auto Dealer Leads Scraper | up to 500 per city; about 40 seconds per lead | Google Maps data plus a website email with a domain check and social links |
+| Law firms by practice area (personal injury, family, immigration, criminal defense and more) | Lawyer Leads Scraper | about 15 to 20 firms per city, several cities per run | Google Maps data plus firm emails with a domain check, practice areas, social links, attorney name on request |
+| Real estate agents, brokers, property managers, mortgage lenders, home inspectors, title companies | Realtor Leads Scraper | up to 1,000 across several cities | Google Maps data plus website emails (not verified) and social links |
+| Restaurants, cafes, bars, any cuisine | Google Maps Restaurant Scraper | up to 120 per search | Google Maps data plus cuisine, price level, menu link, rating breakdown, latest reviews |
+| Second source for the US | Yellow Pages Scraper USA | up to 10,000 | name, phone, email on a few listings, website, address, categories, hours, years in business, BBB-accredited flag; services and payment methods on request |
+| Second source for Canada | Yellow Pages Canada Scraper | up to 10,000 | name, phone, website, address, categories, rating, with hours, services and social links on request; no emails |
+| Second source for Australia | Yellow Pages Australia Scraper | set per run; about 15 seconds per business | name, phone, email when the profile shows one, website, address, categories, services, hours, rating, ABN flag |
+| German businesses with contact data | Gelbe Seiten Scraper | up to 10,000 per search | name, branch, address, phone, email, website, opening hours, rating, coordinates |
+| Yelp listings and a second set of ratings | Yelp Business Scraper | up to 500 | name, Yelp rating, review count, price range, categories, phone, website, address, claimed flag; no emails |
 | Trust check, US and Canada | BBB Business Scraper | up to 1,000 | BBB rating, accreditation, years in business, complaints, reviews, entity type |
 | Clean emails before outreach | Email Validator | up to 10,000 | valid, risky or invalid with reasons; syntax, DNS, mail-server, disposable, role and free-provider checks, without sending mail |
 
@@ -35,7 +47,7 @@ Not included: lists of private individuals, home addresses, personal phone numbe
 ## How to set it up
 
 1. Install the plugin from the Claude directory (claude.ai > Customize > Plugins) or in Claude Code with `claude plugin install local-business-leads@imzlab-local-leads` after adding the marketplace `afzalbuilds/local-business-leads`.
-2. Open the plugin's **Connectors** tab and connect the **business-leads** server. It is Apify's official MCP server (`mcp.apify.com`) limited to the eight listing Actors, so a browser window opens for you to sign in or create a free Apify account. Free accounts include monthly usage credit, so you can try it without adding a card. Claude may note that the server is not a separately registered directory connector; that is expected, because it is Apify's hosted server rather than one Imzlab runs.
+2. Open the plugin's **Connectors** tab and connect the **business-leads** server. It is Apify's official MCP server (`mcp.apify.com`) limited to the fourteen listing Actors, so a browser window opens for you to sign in or create a free Apify account. Free accounts include monthly usage credit, so you can try it without adding a card. Claude may note that the server is not a separately registered directory connector; that is expected, because it is Apify's hosted server rather than one Imzlab runs.
 3. Ask Claude for a list.
 
 In Claude Code, `/mcp` shows the connection state, and `/local-business-leads:leads plumbers in Chicago 30` runs a lookup directly.
@@ -130,10 +142,10 @@ hermes plugins enable local-business-leads
 The package declares the business-leads server, but Hermes signs in to a remote server only when your own configuration asks for it. Register the server under the same name with browser sign-in, so Hermes uses your Apify account for it. Run this in a terminal, not from a script, because Hermes starts the sign-in only when it can talk to you:
 
 ```bash
-hermes mcp add business-leads --auth oauth --url "https://mcp.apify.com/?tools=muhammadafzal/google-maps-scraper,muhammadafzal/contractor-lead-scraper,muhammadafzal/worldwide-dentist-scraper,muhammadafzal/google-maps-restaurant-scraper,muhammadafzal/yellow-pages-us-scraper,muhammadafzal/yellow-pages-ca-scraper,muhammadafzal/bbb-business-scraper,muhammadafzal/email-address-validator"
+hermes mcp add business-leads --auth oauth --url "https://mcp.apify.com/?tools=muhammadafzal/google-maps-scraper,muhammadafzal/contractor-lead-scraper,muhammadafzal/worldwide-dentist-scraper,muhammadafzal/google-maps-restaurant-scraper,muhammadafzal/yellow-pages-us-scraper,muhammadafzal/yellow-pages-ca-scraper,muhammadafzal/bbb-business-scraper,muhammadafzal/email-address-validator,muhammadafzal/yellow-pages-au-scraper,muhammadafzal/gelbe-seiten-scraper,muhammadafzal/yelp-scraper,muhammadafzal/auto-dealer-lead-scraper,muhammadafzal/lawyer-lead-scraper,muhammadafzal/realtor-lead-scraper"
 ```
 
-Hermes opens Apify's consent page in your browser. After you allow access it lists the server's tools (the eight listing Actors plus the run, dataset and record tools); press Enter to enable them all. `hermes mcp test business-leads` confirms the connection, and `hermes mcp login business-leads` signs in again later if the access is ever revoked.
+Hermes opens Apify's consent page in your browser. After you allow access it lists the server's tools (the fourteen listing Actors plus the run, dataset and record tools); press Enter to enable them all. `hermes mcp test business-leads` confirms the connection, and `hermes mcp login business-leads` signs in again later if the access is ever revoked.
 
 Every list request is a paid Actor run on your Apify account, so the package marks the server `untrusted`: Hermes asks before each call and refuses them in unattended runs. Your own server entry replaces the package's entry, including that setting; add `trust: untrusted` under `mcp_servers.business-leads` in `~/.hermes/config.yaml` to keep the prompts.
 
@@ -148,7 +160,7 @@ npx skills add afzalbuilds/local-business-leads -a opencode -g
 ```
 
 ```bash
-opencode mcp add business-leads --url "https://mcp.apify.com/?tools=muhammadafzal/google-maps-scraper,muhammadafzal/contractor-lead-scraper,muhammadafzal/worldwide-dentist-scraper,muhammadafzal/google-maps-restaurant-scraper,muhammadafzal/yellow-pages-us-scraper,muhammadafzal/yellow-pages-ca-scraper,muhammadafzal/bbb-business-scraper,muhammadafzal/email-address-validator"
+opencode mcp add business-leads --url "https://mcp.apify.com/?tools=muhammadafzal/google-maps-scraper,muhammadafzal/contractor-lead-scraper,muhammadafzal/worldwide-dentist-scraper,muhammadafzal/google-maps-restaurant-scraper,muhammadafzal/yellow-pages-us-scraper,muhammadafzal/yellow-pages-ca-scraper,muhammadafzal/bbb-business-scraper,muhammadafzal/email-address-validator,muhammadafzal/yellow-pages-au-scraper,muhammadafzal/gelbe-seiten-scraper,muhammadafzal/yelp-scraper,muhammadafzal/auto-dealer-lead-scraper,muhammadafzal/lawyer-lead-scraper,muhammadafzal/realtor-lead-scraper"
 ```
 
 ```bash
@@ -175,7 +187,7 @@ For the `/leads`, `/leads-report` and `/bbb-check` commands and the lead-list-bu
 Any MCP client can use the Actors directly by adding this URL as a remote (streamable HTTP) server with OAuth:
 
 ```
-https://mcp.apify.com/?tools=muhammadafzal/google-maps-scraper,muhammadafzal/contractor-lead-scraper,muhammadafzal/worldwide-dentist-scraper,muhammadafzal/google-maps-restaurant-scraper,muhammadafzal/yellow-pages-us-scraper,muhammadafzal/yellow-pages-ca-scraper,muhammadafzal/bbb-business-scraper,muhammadafzal/email-address-validator
+https://mcp.apify.com/?tools=muhammadafzal/google-maps-scraper,muhammadafzal/contractor-lead-scraper,muhammadafzal/worldwide-dentist-scraper,muhammadafzal/google-maps-restaurant-scraper,muhammadafzal/yellow-pages-us-scraper,muhammadafzal/yellow-pages-ca-scraper,muhammadafzal/bbb-business-scraper,muhammadafzal/email-address-validator,muhammadafzal/yellow-pages-au-scraper,muhammadafzal/gelbe-seiten-scraper,muhammadafzal/yelp-scraper,muhammadafzal/auto-dealer-lead-scraper,muhammadafzal/lawyer-lead-scraper,muhammadafzal/realtor-lead-scraper
 ```
 
 ## n8n workflow templates
@@ -184,17 +196,23 @@ Two ready-made n8n workflows use the same lead Actors: a form that saves Google 
 
 ## Pricing
 
-The plugin itself is free. Each row is billed by Apify on your account at the Actor's pay-per-event price. Prices below are the Apify Store prices on the FREE tier as of 2026-11-13. Paid Apify plans get a discount, empty or blocked searches charge no rows, and contractor leads with no phone, website or email are free.
+The plugin itself is free. Each row is billed by Apify on your account at the Actor's pay-per-event price. Prices below are the Apify Store prices on the FREE tier as of 2026-12-11. Paid Apify plans get a discount, empty or blocked searches charge no rows, and contractor leads with no phone, website or email are free. The other niche sources charge for every lead, whether or not its website shows an email.
 
 | Source | Per row | Per run start | Example |
 |---|---|---|---|
 | Google Maps (any niche) | USD 0.004 | USD 0.006 | 100 places in 2 searches: about USD 0.41 |
 | Restaurants | USD 0.004 | USD 0.006 | 40 restaurants with reviews: about USD 0.17 |
+| Yelp | USD 0.004 | USD 0.006 | 30 businesses: about USD 0.13 |
 | Yellow Pages Canada | USD 0.005 | USD 0.013 | 60 listings: about USD 0.31 |
+| Yellow Pages Australia | USD 0.005 | USD 0.011 | 20 listings: about USD 0.11 |
+| Gelbe Seiten (Germany) | USD 0.009 with phone, email and website; USD 0.005 for name and address only | USD 0.005 | 20 businesses with contact data: about USD 0.19 |
 | Yellow Pages USA | USD 0.011 | USD 0.019 | 60 listings: about USD 0.69 |
-| BBB profiles | USD 0.025 | USD 0.010 | 10 profiles: about USD 0.26 |
+| BBB profiles | USD 0.025 | USD 0.005 | 10 profiles: about USD 0.26 |
+| Law firms (with emails) | USD 0.025 | none charged today | 20 firms: about USD 0.50 |
+| Real estate (with emails) | USD 0.04 | USD 0.006 | 40 leads: about USD 1.61 |
 | Dentists (with emails) | USD 0.05 | USD 0.005 | 30 dentists: about USD 1.51 |
 | Contractors (with emails and checks) | USD 0.05 | USD 0.0001 | 25 roofers: about USD 1.25 |
+| Car dealers (with emails) | USD 0.05 | USD 0.013 | 25 dealers: about USD 1.26 |
 | Email validation | USD 0.0015 | USD 0.006 | 1,000 addresses: about USD 1.51 |
 
 Before anything estimated above USD 0.50, Claude tells you the estimate and asks before running. Ask "what will this cost" to get an estimate without running anything.
@@ -209,25 +227,27 @@ Before anything estimated above USD 0.50, Claude tells you the estimate and asks
 
 ## Frequently asked questions
 
-**Does Google Maps give me emails?** No. Google Maps listings have no emails. The dentist and contractor sources open each business website to find a published email, and Yellow Pages lists emails for some businesses. For other niches, ask for Yellow Pages as a second source, or validate emails you already have.
+**Does Google Maps give me emails?** No. Google Maps listings have no emails. The dentist, contractor, car dealer, law firm and real estate sources open each business website to find a published email, and Yellow Pages USA and Australia and Gelbe Seiten list emails for some businesses. Not every website publishes one: the listings' own test runs found an email for about a third to a half of the businesses. For other niches, ask for a directory as a second source, or validate emails you already have.
 
-**How many rows can I get in one go?** Google Maps lists about 120 places per search, so Claude splits big areas into cities or neighbourhoods and merges the results. Free Apify plans are capped at 20 Google Maps places per run; the other sources have no free-plan cap.
+**Why does Claude use Google Maps when there is a dedicated source for my niche?** Price. A Google Maps place costs USD 0.004; a law firm lead costs USD 0.025, a real estate lead USD 0.04, and a dentist, contractor or car dealer lead USD 0.05. The extra pays for opening each business website to collect emails, social links and niche fields. Ask for emails and Claude switches to the niche source.
 
-**Which countries work?** Google Maps: US, UK, Canada, Australia, Germany, France, Spain, Italy, Japan, Brazil, India and Mexico. Dentists: any country. Contractors: US and Canada work best. Restaurants: any country Google Maps covers. Yellow Pages: US and Canada. BBB: US and Canada.
+**How many rows can I get in one go?** Google Maps lists about 120 places per search, so Claude splits big areas into cities or neighbourhoods and merges the results. Free and paid Apify plans have the same row limits; the earlier cap of 20 Google Maps places per run on free plans is gone. The car dealer, law firm and Yellow Pages Australia sources read one business at a time (15 to 40 seconds each), so Claude keeps those runs to about 25 rows.
+
+**Which countries work?** Google Maps: US, UK, Canada, Australia, Germany, France, Spain, Italy, Japan, Brazil, India and Mexico. Dentists: any country. Contractors: US and Canada work best. Restaurants: any country Google Maps covers. Car dealers, law firms and real estate: built and checked on US cities. Yellow Pages: US, Canada and Australia. Gelbe Seiten: Germany. Yelp: wherever Yelp lists businesses. BBB: US and Canada.
 
 **What does "risky" mean on an email?** It passed the checks but is lower quality for business outreach: a consumer domain such as gmail.com, a role address such as info@, or a check that was switched off. "Invalid" means bad syntax, a dead domain, no mail server or a disposable domain.
 
 **Is this legal?** The sources read public business listings that the businesses publish to be found by customers. You are responsible for how you contact them.
 
-**Can I import into HubSpot or Salesforce?** Yes. Ask for a HubSpot or Salesforce CSV and Claude names the columns for the import, or asks the contractor source for its HubSpot or Salesforce format directly.
+**Can I import into HubSpot or Salesforce?** Yes. Ask for a HubSpot or Salesforce CSV and Claude names the columns for the import, or asks the contractor, car dealer, law firm or real estate source for its HubSpot or Salesforce format directly.
 
-**Is this an official Google, Yellow Pages or BBB tool?** No. This plugin and the Actors are independent and not affiliated with Google, Yellow Pages, Thryv, BBB or Apify.
+**Is this an official Google, Yellow Pages, Gelbe Seiten, Yelp or BBB tool?** No. This plugin and the Actors are independent and not affiliated with Google, Yellow Pages, Thryv, Gelbe Seiten, Yelp, BBB or Apify.
 
 ## Skills and commands in this plugin
 
-- **find-business-leads**: any niche and place, routed to the right source, deduplicated, one table.
+- **find-business-leads**: any niche and place, routed to the right source for the niche and country, deduplicated, one table.
 - **lead-list-cleanup**: merge lists, remove duplicates, validate emails, export CSV or CRM columns.
-- **business-trust-check**: BBB rating, accreditation and complaints for a shortlist.
+- **business-trust-check**: BBB rating, accreditation and complaints for a shortlist, with Yelp ratings where BBB has no profile.
 - **leads-cost-estimate**: estimate the Apify cost before running.
 - **/local-business-leads:leads**, **/local-business-leads:leads-report** and **/local-business-leads:bbb-check** commands (Claude Code, Cowork, Gemini CLI, Copilot, Grok Build, OpenCode).
 - **lead-list-builder** agent (Claude Code, Cowork, Gemini CLI, Copilot, Grok Build, OpenCode): unattended multi-city build with a spending cap, CSV and summary on disk.
@@ -236,6 +256,6 @@ Codex and Hermes Agent load the skills and the business-leads server only; there
 
 ## Source and support
 
-Source: https://github.com/afzalbuilds/local-business-leads. Issues and feature requests: https://github.com/afzalbuilds/local-business-leads/issues. The Actors are published on Apify Store by Imzlab Technologies under the `muhammadafzal` account.
+Source: https://github.com/afzalbuilds/local-business-leads. Changes in each version: [CHANGELOG.md](CHANGELOG.md). Issues and feature requests: https://github.com/afzalbuilds/local-business-leads/issues. The Actors are published on Apify Store by Imzlab Technologies under the `muhammadafzal` account.
 
-Last verified: 2026-11-16. Checked with the plugin validators of Claude Code, Gemini CLI, Grok Build and Hermes Agent 0.23.1; install and loading checked in Codex 0.167, Gemini CLI 0.68.0, GitHub Copilot CLI 1.0.112 and OpenCode 1.18.27.
+Last verified: 2026-12-11 for Actor prices, limits and inputs, read from the live Apify listings; the six sources added that day are documented from their listings and were not yet run through the plugin. On 2026-11-16 the plugin was checked with the plugin validators of Claude Code, Gemini CLI, Grok Build and Hermes Agent 0.23.1; install and loading checked in Codex 0.167, Gemini CLI 0.68.0, GitHub Copilot CLI 1.0.112 and OpenCode 1.18.27.

@@ -32,11 +32,11 @@ Contractor workflow header row:
 
 ## Changing the contractor search
 
-Open the **Find contractor leads** node and edit `businessType`, `location` and `maxResults` in the JSON input. `businessType` accepts `HVAC Company`, `Plumber`, `Roofer`, `Electrician`, `General Contractor`, `Landscaper`, `Painter`, `Pest Control` or `Custom` (with a `searchQuery`).
+Open the **Find contractor leads** node and edit `businessType`, `location` and `maxResults` in the JSON input. `businessType` accepts `HVAC Company`, `Plumber`, `Roofer`, `Electrician`, `General Contractor`, `Landscaper`, `Painter`, `Pest Control`, the HVAC and electrical specialties listed on the Actor's input page, or `Custom` (with a `searchQuery`). To search several cities in one run, replace `location` with `locations`, a list of up to 50 cities.
 
 ## Cost
 
-Billed by Apify to your own account. Google Maps: about USD 0.004 per place plus USD 0.006 per run; free Apify plans are capped at 20 places per run. Contractor leads: about USD 0.05 per lead that has a phone, website or email. Email validation: about USD 0.0015 per address. The workflows cap one run at USD 1 (Google Maps), USD 2 (contractors) and USD 1 (validation).
+Billed by Apify to your own account. Google Maps: about USD 0.004 per place plus USD 0.006 per run, with the same limits on free and paid Apify plans. Contractor leads: about USD 0.05 per lead that has a phone, website or email. Email validation: about USD 0.0015 per address. The workflows cap one run at USD 1 (Google Maps), USD 2 (contractors) and USD 1 (validation).
 
 ## What was tested
 

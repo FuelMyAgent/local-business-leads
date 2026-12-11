@@ -113,7 +113,7 @@
         "maxTotalChargeUsd": 1,
         "authentication": "apifyApi"
       },
-      "notes": "Runs the Apify Actor muhammadafzal/google-maps-scraper. maxResults is the spending control (about USD 0.004 per place); free Apify plans are capped at 20 places per run. An empty search returns no rows, so this node always outputs an item and the next node routes the empty case.",
+      "notes": "Runs the Apify Actor muhammadafzal/google-maps-scraper. maxResults is the spending control (about USD 0.004 per place). An empty search returns no rows, so this node always outputs an item and the next node routes the empty case.",
       "alwaysOutputData": true,
       "onError": "continueRegularOutput"
     },
