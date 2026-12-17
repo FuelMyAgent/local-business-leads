@@ -1,10 +1,10 @@
 {
   "name": "imzlab-local-leads",
   "owner": {
-    "name": "Imzlab Technologies",
-    "email": "info@imzlab.com"
+    "name": "FuelMyAgent",
+    "email": "info@fuelmyagent.com"
   },
-  "description": "Imzlab Technologies plugins for Claude: local business lead lists.",
+  "description": "FuelMyAgent plugins for Claude: local business lead lists.",
   "plugins": [
     {
       "name": "local-business-leads",

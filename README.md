@@ -46,7 +46,7 @@ Not included: lists of private individuals, home addresses, personal phone numbe
 
 ## How to set it up
 
-1. Install the plugin from the Claude directory (claude.ai > Customize > Plugins) or in Claude Code with `claude plugin install local-business-leads@imzlab-local-leads` after adding the marketplace `afzalbuilds/local-business-leads`.
+1. Install the plugin from the Claude directory (claude.ai > Customize > Plugins) or in Claude Code with `claude plugin install local-business-leads@imzlab-local-leads` after adding the marketplace `FuelMyAgent/local-business-leads`.
 2. Open the plugin's **Connectors** tab and connect the **business-leads** server. It is Apify's official MCP server (`mcp.apify.com`) limited to the fourteen listing Actors, so a browser window opens for you to sign in or create a free Apify account. Free accounts include monthly usage credit, so you can try it without adding a card. Claude may note that the server is not a separately registered directory connector; that is expected, because it is Apify's hosted server rather than one Imzlab runs.
 3. Ask Claude for a list.
 
@@ -76,7 +76,7 @@ Checked on 2026-11-16: the plugin installs, and its skills and server load, in C
 Needs Codex CLI 0.142 or newer (`codex update`). The Codex app uses the same settings, so the plugin appears there too.
 
 ```bash
-codex plugin marketplace add afzalbuilds/local-business-leads
+codex plugin marketplace add FuelMyAgent/local-business-leads
 ```
 
 ```bash
@@ -92,17 +92,17 @@ The last command opens Apify's sign-in page in your browser. Ask Codex for a lis
 ### Gemini CLI
 
 ```bash
-gemini extensions install https://github.com/afzalbuilds/local-business-leads
+gemini extensions install https://github.com/FuelMyAgent/local-business-leads
 ```
 
 When Gemini CLI first connects to the business-leads server it opens Apify's sign-in page in your browser; if it does not, run `/mcp auth business-leads` inside Gemini CLI. The extension adds the skills, the `/leads`, `/leads-report` and `/bbb-check` commands and the lead-list-builder subagent. Update it later with `gemini extensions update local-business-leads`.
 
-Qwen Code installs the same extension: `qwen extensions install afzalbuilds/local-business-leads`.
+Qwen Code installs the same extension: `qwen extensions install FuelMyAgent/local-business-leads`.
 
 ### GitHub Copilot CLI and VS Code
 
 ```bash
-copilot plugin marketplace add afzalbuilds/local-business-leads
+copilot plugin marketplace add FuelMyAgent/local-business-leads
 ```
 
 ```bash
@@ -111,12 +111,12 @@ copilot plugin install local-business-leads@imzlab-local-leads
 
 In a Copilot CLI session, run `/mcp auth business-leads` to sign in to Apify. The plugin adds the skills, the `/leads`, `/leads-report` and `/bbb-check` commands, the lead-list-builder agent and the business-leads server.
 
-In VS Code, turn on the `chat.plugins.enabled` setting, run **Chat: Install Plugin from Source** from the Command Palette and enter `afzalbuilds/local-business-leads`.
+In VS Code, turn on the `chat.plugins.enabled` setting, run **Chat: Install Plugin from Source** from the Command Palette and enter `FuelMyAgent/local-business-leads`.
 
 ### Grok Build
 
 ```bash
-grok plugin install afzalbuilds/local-business-leads
+grok plugin install FuelMyAgent/local-business-leads
 ```
 
 Grok asks you to confirm that you trust the plugin; its business-leads server stays off until you do. Then open `/mcps`, select **business-leads** and press `i` to sign in to Apify. Ask Grok for a list.
@@ -132,7 +132,7 @@ On grok.com you can use the Actors today without the skills: open Connectors, ad
 Needs Hermes 0.21.6 or newer, which loads Agent Plugins packages (a root `plugin.json`).
 
 ```bash
-hermes plugins install afzalbuilds/local-business-leads --no-enable
+hermes plugins install FuelMyAgent/local-business-leads --no-enable
 ```
 
 ```bash
@@ -149,14 +149,14 @@ Hermes opens Apify's consent page in your browser. After you allow access it lis
 
 Every list request is a paid Actor run on your Apify account, so the package marks the server `untrusted`: Hermes asks before each call and refuses them in unattended runs. Your own server entry replaces the package's entry, including that setting; add `trust: untrusted` under `mcp_servers.business-leads` in `~/.hermes/config.yaml` to keep the prompts.
 
-To install only one skill instead of the whole package: `hermes skills install afzalbuilds/local-business-leads/skills/find-business-leads`. The business-leads server still has to be added as above.
+To install only one skill instead of the whole package: `hermes skills install FuelMyAgent/local-business-leads/skills/find-business-leads`. The business-leads server still has to be added as above.
 
 ### OpenCode
 
 OpenCode has no plugin bundle, so the skills, the server and the extras are added separately:
 
 ```bash
-npx skills add afzalbuilds/local-business-leads -a opencode -g
+npx skills add FuelMyAgent/local-business-leads -a opencode -g
 ```
 
 ```bash
@@ -173,14 +173,14 @@ For the `/leads`, `/leads-report` and `/bbb-check` commands and the lead-list-bu
 
 | App | How to install |
 |---|---|
-| Google Antigravity | `agy plugin install https://github.com/afzalbuilds/local-business-leads` |
-| Kiro | Powers panel, **Add Custom Power**, **Import power from GitHub**, then `https://github.com/afzalbuilds/local-business-leads` |
-| Devin (formerly Windsurf) | `devin plugins install afzalbuilds/local-business-leads` |
-| Factory Droid | `droid plugin marketplace add afzalbuilds/local-business-leads`, then `droid plugin install local-business-leads@imzlab-local-leads --scope user` |
-| Augment (Auggie CLI) | `auggie plugin marketplace add afzalbuilds/local-business-leads`, then enable the plugin in `/plugins` |
-| JetBrains Junie CLI | `/extensions marketplace add afzalbuilds/local-business-leads`, then `/extensions install local-business-leads` |
+| Google Antigravity | `agy plugin install https://github.com/FuelMyAgent/local-business-leads` |
+| Kiro | Powers panel, **Add Custom Power**, **Import power from GitHub**, then `https://github.com/FuelMyAgent/local-business-leads` |
+| Devin (formerly Windsurf) | `devin plugins install FuelMyAgent/local-business-leads` |
+| Factory Droid | `droid plugin marketplace add FuelMyAgent/local-business-leads`, then `droid plugin install local-business-leads@imzlab-local-leads --scope user` |
+| Augment (Auggie CLI) | `auggie plugin marketplace add FuelMyAgent/local-business-leads`, then enable the plugin in `/plugins` |
+| JetBrains Junie CLI | `/extensions marketplace add FuelMyAgent/local-business-leads`, then `/extensions install local-business-leads` |
 | Mistral Vibe | clone this repository into `~/.vibe/plugins/local-business-leads`, run `/reload-plugins`, then `/mcp login business-leads` |
-| Cline, Kilo Code, Amp, Goose and other agents that read Agent Skills | `npx skills add afzalbuilds/local-business-leads` installs the skills; then add the server URL below as a remote MCP server with OAuth in that app |
+| Cline, Kilo Code, Amp, Goose and other agents that read Agent Skills | `npx skills add FuelMyAgent/local-business-leads` installs the skills; then add the server URL below as a remote MCP server with OAuth in that app |
 
 ### Server URL
 
@@ -223,7 +223,7 @@ Before anything estimated above USD 0.50, Claude tells you the estimate and asks
 - Results are stored in your Apify account's datasets for your plan's retention period, where you can download them as CSV, Excel or JSON. The plugin stores nothing itself and sends nothing to any other service.
 - Results are business listings. Use them for business-to-business outreach and research in line with the marketing laws that apply to you (for example CAN-SPAM, CASL, PECR and GDPR) and honour opt-out requests.
 - You authorize Apify through OAuth in the plugin's Connectors tab. The plugin itself holds no Apify account details.
-- Full policy: https://imzlab.com/privacy#local-leads. Terms: https://imzlab.com/terms#local-leads. Support: https://imzlab.com/support#local-leads
+- Full policy: https://fuelmyagent.com/privacy#local-leads. Terms: https://fuelmyagent.com/terms#plugins. Support: https://fuelmyagent.com/support#local-leads
 
 ## Frequently asked questions
 
@@ -256,6 +256,6 @@ Codex and Hermes Agent load the skills and the business-leads server only; there
 
 ## Source and support
 
-Source: https://github.com/afzalbuilds/local-business-leads. Changes in each version: [CHANGELOG.md](CHANGELOG.md). Issues and feature requests: https://github.com/afzalbuilds/local-business-leads/issues. The Actors are published on Apify Store by Imzlab Technologies under the `muhammadafzal` account.
+Source: https://github.com/FuelMyAgent/local-business-leads. Changes in each version: [CHANGELOG.md](CHANGELOG.md). Issues and feature requests: https://github.com/FuelMyAgent/local-business-leads/issues. The Actors are published on Apify Store under the `muhammadafzal` account.
 
 Last verified: 2026-12-11 for Actor prices, limits and inputs, read from the live Apify listings; the six sources added that day are documented from their listings and were not yet run through the plugin. On 2026-11-16 the plugin was checked with the plugin validators of Claude Code, Gemini CLI, Grok Build and Hermes Agent 0.23.1; install and loading checked in Codex 0.167, Gemini CLI 0.68.0, GitHub Copilot CLI 1.0.112 and OpenCode 1.18.27.

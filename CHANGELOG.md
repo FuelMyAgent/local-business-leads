@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.1 (2026-12-17)
+
+- The repository moved to the FuelMyAgent organization: https://github.com/FuelMyAgent/local-business-leads. GitHub redirects the old afzalbuilds address, so existing installs and clones keep working. The install commands in the README now use `FuelMyAgent/local-business-leads`. The marketplace name is unchanged, so the install id is still `local-business-leads@imzlab-local-leads`.
+- The author and contact in every manifest are now FuelMyAgent, info@fuelmyagent.com and https://fuelmyagent.com, and the privacy, terms and support links point to fuelmyagent.com.
+
 ## 1.3.0 (2026-12-11)
 
 - Added six sources: Yellow Pages Australia, Gelbe Seiten (Germany), Yelp, and niche lead lists with emails for car dealerships, law firms and real estate agents and brokers.

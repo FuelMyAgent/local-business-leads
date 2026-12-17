@@ -1,15 +1,15 @@
 {
   "name": "local-business-leads",
   "displayName": "Local Business Leads: Google Maps, Yellow Pages & BBB",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "Build local business lead lists in Claude: any niche and city from Google Maps, plus Yellow Pages (US, CA, AU), Gelbe Seiten, Yelp, BBB ratings, and dentist, contractor, HVAC, law firm, real estate, car dealer and restaurant lists with phones, websites, ratings and emails. Dedupe, validate emails and export CSV. Pay per record on your Apify account.",
   "author": {
-    "name": "Imzlab Technologies",
-    "email": "info@imzlab.com",
-    "url": "https://imzlab.com"
+    "name": "FuelMyAgent",
+    "email": "info@fuelmyagent.com",
+    "url": "https://fuelmyagent.com"
   },
-  "homepage": "https://github.com/afzalbuilds/local-business-leads#readme",
-  "repository": "https://github.com/afzalbuilds/local-business-leads",
+  "homepage": "https://github.com/FuelMyAgent/local-business-leads#readme",
+  "repository": "https://github.com/FuelMyAgent/local-business-leads",
   "license": "MIT",
   "keywords": [
     "lead generation",
@@ -34,7 +34,7 @@
     "apify"
   ],
   "icon": "./assets/icon.png",
-  "documentationUrl": "https://github.com/afzalbuilds/local-business-leads#readme",
-  "supportUrl": "https://imzlab.com/support#local-leads",
-  "privacyPolicyUrl": "https://imzlab.com/privacy#local-leads"
+  "documentationUrl": "https://github.com/FuelMyAgent/local-business-leads#readme",
+  "supportUrl": "https://fuelmyagent.com/support#local-leads",
+  "privacyPolicyUrl": "https://fuelmyagent.com/privacy#local-leads"
 }

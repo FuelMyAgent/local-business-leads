@@ -1,7 +1,7 @@
 {
   "name": "imzlab-local-leads",
   "interface": {
-    "displayName": "Imzlab Technologies"
+    "displayName": "FuelMyAgent"
   },
   "plugins": [
     {
