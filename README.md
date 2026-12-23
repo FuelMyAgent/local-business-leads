@@ -46,8 +46,18 @@ Not included: lists of private individuals, home addresses, personal phone numbe
 
 ## How to set it up
 
-1. Install the plugin from the Claude directory (claude.ai > Customize > Plugins) or in Claude Code with `claude plugin install local-business-leads@imzlab-local-leads` after adding the marketplace `FuelMyAgent/local-business-leads`.
-2. Open the plugin's **Connectors** tab and connect the **business-leads** server. It is Apify's official MCP server (`mcp.apify.com`) limited to the fourteen listing Actors, so a browser window opens for you to sign in or create a free Apify account. Free accounts include monthly usage credit, so you can try it without adding a card. Claude may note that the server is not a separately registered directory connector; that is expected, because it is Apify's hosted server rather than one Imzlab runs.
+1. Install the plugin. In Claude Code (2.1.292 or newer), one command adds the FuelMyAgent marketplace and installs it:
+
+   ```bash
+   claude plugin install local-business-leads --marketplace FuelMyAgent/fuelmyagent
+   ```
+
+   On an older version, run `claude plugin marketplace add FuelMyAgent/fuelmyagent`, then `claude plugin install local-business-leads@fuelmyagent`. Claude Code downloads plugins with Git, so Git must be installed.
+
+   If you installed the plugin earlier from this repository, remove that copy first so it does not load twice; the [changelog](CHANGELOG.md) has the command.
+
+   In the Claude app (chat and Cowork), [open the plugin in Claude](https://claude.ai/customize/plugins/new?marketplace=FuelMyAgent%2Ffuelmyagent&plugin=local-business-leads). The **Add marketplace** window comes up with the address filled in: press **Sync**, then **Add** on the plugin. To do it by hand, open **Customize > Plugins**, choose **Add > Add marketplace > Add from a repository** and enter `FuelMyAgent/fuelmyagent`, then choose the plugin and press **Add**.
+2. Open the plugin's **Connectors** tab and connect the **business-leads** server. It is Apify's official MCP server (`mcp.apify.com`) limited to the fourteen listing Actors, so a browser window opens for you to sign in or create a free Apify account. Free accounts include monthly usage credit, so you can try it without adding a card. Claude may note that the server is not a separately registered directory connector; that is expected, because it is Apify's hosted server rather than one FuelMyAgent runs.
 3. Ask Claude for a list.
 
 In Claude Code, `/mcp` shows the connection state, and `/local-business-leads:leads plumbers in Chicago 30` runs a lookup directly.
@@ -76,11 +86,11 @@ Checked on 2026-11-16: the plugin installs, and its skills and server load, in C
 Needs Codex CLI 0.142 or newer (`codex update`). The Codex app uses the same settings, so the plugin appears there too.
 
 ```bash
-codex plugin marketplace add FuelMyAgent/local-business-leads
+codex plugin marketplace add FuelMyAgent/fuelmyagent
 ```
 
 ```bash
-codex plugin add local-business-leads@imzlab-local-leads
+codex plugin add local-business-leads@fuelmyagent
 ```
 
 ```bash
@@ -97,16 +107,16 @@ gemini extensions install https://github.com/FuelMyAgent/local-business-leads
 
 When Gemini CLI first connects to the business-leads server it opens Apify's sign-in page in your browser; if it does not, run `/mcp auth business-leads` inside Gemini CLI. The extension adds the skills, the `/leads`, `/leads-report` and `/bbb-check` commands and the lead-list-builder subagent. Update it later with `gemini extensions update local-business-leads`.
 
-Qwen Code installs the same extension: `qwen extensions install FuelMyAgent/local-business-leads`.
+Qwen Code installs the same extension: `qwen extensions install FuelMyAgent/local-business-leads:local-business-leads`.
 
 ### GitHub Copilot CLI and VS Code
 
 ```bash
-copilot plugin marketplace add FuelMyAgent/local-business-leads
+copilot plugin marketplace add FuelMyAgent/fuelmyagent
 ```
 
 ```bash
-copilot plugin install local-business-leads@imzlab-local-leads
+copilot plugin install local-business-leads@fuelmyagent
 ```
 
 In a Copilot CLI session, run `/mcp auth business-leads` to sign in to Apify. The plugin adds the skills, the `/leads`, `/leads-report` and `/bbb-check` commands, the lead-list-builder agent and the business-leads server.
@@ -116,10 +126,10 @@ In VS Code, turn on the `chat.plugins.enabled` setting, run **Chat: Install Plug
 ### Grok Build
 
 ```bash
-grok plugin install FuelMyAgent/local-business-leads
+grok plugin install FuelMyAgent/local-business-leads --trust
 ```
 
-Grok asks you to confirm that you trust the plugin; its business-leads server stays off until you do. Then open `/mcps`, select **business-leads** and press `i` to sign in to Apify. Ask Grok for a list.
+`--trust` confirms that you trust the plugin; without it, Grok installs nothing. Then open `/mcps`, select **business-leads** and press `i` to sign in to Apify. Ask Grok for a list.
 
 ### Grok Bot and Cursor
 
@@ -132,11 +142,7 @@ On grok.com you can use the Actors today without the skills: open Connectors, ad
 Needs Hermes 0.21.6 or newer, which loads Agent Plugins packages (a root `plugin.json`).
 
 ```bash
-hermes plugins install FuelMyAgent/local-business-leads --no-enable
-```
-
-```bash
-hermes plugins enable local-business-leads
+hermes plugins install FuelMyAgent/local-business-leads --enable
 ```
 
 The package declares the business-leads server, but Hermes signs in to a remote server only when your own configuration asks for it. Register the server under the same name with browser sign-in, so Hermes uses your Apify account for it. Run this in a terminal, not from a script, because Hermes starts the sign-in only when it can talk to you:
@@ -176,8 +182,8 @@ For the `/leads`, `/leads-report` and `/bbb-check` commands and the lead-list-bu
 | Google Antigravity | `agy plugin install https://github.com/FuelMyAgent/local-business-leads` |
 | Kiro | Powers panel, **Add Custom Power**, **Import power from GitHub**, then `https://github.com/FuelMyAgent/local-business-leads` |
 | Devin (formerly Windsurf) | `devin plugins install FuelMyAgent/local-business-leads` |
-| Factory Droid | `droid plugin marketplace add FuelMyAgent/local-business-leads`, then `droid plugin install local-business-leads@imzlab-local-leads --scope user` |
-| Augment (Auggie CLI) | `auggie plugin marketplace add FuelMyAgent/local-business-leads`, then enable the plugin in `/plugins` |
+| Factory Droid | `droid plugin marketplace add FuelMyAgent/fuelmyagent`, then `droid plugin install local-business-leads@fuelmyagent --scope user` |
+| Augment (Auggie CLI) | `auggie plugin marketplace add FuelMyAgent/fuelmyagent`, then enable the plugin in `/plugins` |
 | JetBrains Junie CLI | `/extensions marketplace add FuelMyAgent/local-business-leads`, then `/extensions install local-business-leads` |
 | Mistral Vibe | clone this repository into `~/.vibe/plugins/local-business-leads`, run `/reload-plugins`, then `/mcp login business-leads` |
 | Cline, Kilo Code, Amp, Goose and other agents that read Agent Skills | `npx skills add FuelMyAgent/local-business-leads` installs the skills; then add the server URL below as a remote MCP server with OAuth in that app |

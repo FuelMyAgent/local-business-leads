@@ -1,6 +1,6 @@
 # Local Business Leads: Google Maps, Yellow Pages & BBB
 
-This extension builds local business lead lists from Google Maps, Yellow Pages (USA, Canada, Australia), Gelbe Seiten, Yelp, BBB and niche sources for dentists, contractors, car dealers, law firms, real estate and restaurants with Imzlab Technologies' Actors on Apify, through the `business-leads` MCP server. The full instructions live in the extension's skills. Activate the matching skill before you call any of the server's tools:
+This extension builds local business lead lists from Google Maps, Yellow Pages (USA, Canada, Australia), Gelbe Seiten, Yelp, BBB and niche sources for dentists, contractors, car dealers, law firms, real estate and restaurants with FuelMyAgent's Actors on Apify, through the `business-leads` MCP server. The full instructions live in the extension's skills. Activate the matching skill before you call any of the server's tools:
 
 - `find-business-leads`: any niche and place, routed to the right source for the niche and country.
 - `lead-list-cleanup`: merging, deduplicating, email validation and CSV export.
