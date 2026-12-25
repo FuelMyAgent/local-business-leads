@@ -4,6 +4,14 @@ Build local business lead lists without leaving Claude. Ask for any business typ
 
 It works in Claude chat, in Cowork and in Claude Code, and the same repository also installs as a native plugin in OpenAI Codex, Gemini CLI, GitHub Copilot, Grok, Cursor, Hermes Agent and OpenCode, with the skills usable in many more agents (see [Other AI agents](#other-ai-agents-codex-gemini-cli-copilot-and-more)). There are no developer accounts to set up and nothing to configure. Lookups run as pay-per-record Apify Actors on your own Apify account, and you only pay for rows that come back.
 
+## Watch it run
+
+<a href="https://youtu.be/Am5WqetRR0I"><img src="assets/video-find-clients.png" alt="Only 5 of 20 leads worth emailing: watch the full demo on YouTube" width="640"></a>
+
+**[How to Find Clients With Claude (Full Demo, Under $2)](https://youtu.be/Am5WqetRR0I)**: 5 minutes, on YouTube from December 26, 2026, 10:00 AM US Eastern.
+
+One recorded job from start to finish: find 20 roofers in Tampa, check their emails, look eight of them up on the BBB and write a first email to the five worth contacting. It was recorded on December 23, 2026 in Claude on the web, with four of this plugin's Actors added as a custom connector and named in the prompts; the plugin's own skills were not used. The lookups cost about USD 1.17 on the recording account, or about USD 1.27 at Apify's free-plan prices.
+
 ## What you can ask
 
 - "Find 30 plumbers in Chicago with phone numbers and websites."
