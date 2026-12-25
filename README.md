@@ -16,7 +16,7 @@ One recorded job from start to finish: find 20 roofers in Tampa, check their ema
 
 - "Find 30 plumbers in Chicago with phone numbers and websites."
 - "Dentists in Denver and Boulder with emails, as a CSV."
-- "Roofing companies in Tampa with verified emails and social links."
+- "Roofing companies in Tampa with emails and social links."
 - "Top-rated sushi restaurants in Austin with their latest reviews."
 - "Family law firms in Denver and Boulder with emails and practice areas."
 - "Real estate brokers in Austin and Phoenix with emails and social links."
@@ -37,7 +37,7 @@ Claude picks the right source for the niche and country, runs it, waits for the 
 |---|---|---|---|
 | Any business type, cheapest list, 12 countries (US, UK, CA, AU, DE, FR, ES, IT, JP, BR, IN, MX) | Google Maps Scraper | up to 200 per search, up to 200 searches and 10,000 places per run, same on free Apify plans | name, phone, website, address, city, region, postal code, rating, review count, category, hours, claimed flag, map link |
 | Dentists, orthodontists, dental clinics, worldwide | Dentist Leads Scraper | up to 5,000 across several cities | the above plus specialties and the practice email from the website |
-| Plumbers, roofers, electricians, HVAC, general contractors, landscapers, painters, pest control, HVAC and electrical specialties, any custom trade | Contractor Leads Scraper | up to 500 per trade across up to 50 cities | the above plus website emails with a mailbox check, Facebook, Instagram, LinkedIn, services, license number, service areas |
+| Plumbers, roofers, electricians, HVAC, general contractors, landscapers, painters, pest control, HVAC and electrical specialties, any custom trade | Contractor Leads Scraper | up to 500 per trade across up to 50 cities | the above plus website emails with a check of their domains, Facebook, Instagram, LinkedIn, services, license number, service areas |
 | Car dealerships, used car dealers, body shops, parts stores, motorcycle and RV dealers | Auto Dealer Leads Scraper | up to 500 per city; about 40 seconds per lead | Google Maps data plus a website email with a domain check and social links |
 | Law firms by practice area (personal injury, family, immigration, criminal defense and more) | Lawyer Leads Scraper | about 15 to 20 firms per city, several cities per run | Google Maps data plus firm emails with a domain check, practice areas, social links, attorney name on request |
 | Real estate agents, brokers, property managers, mortgage lenders, home inspectors, title companies | Realtor Leads Scraper | up to 1,000 across several cities | Google Maps data plus website emails (not verified) and social links |

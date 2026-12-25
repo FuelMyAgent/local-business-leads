@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.3 (2026-12-25)
+
+- Contractor leads: small lists can now run on a small budget. The Actor's smallest accepted charge limit fell from USD 1.00 to USD 0.05005, and the plugin sets the limit from the size of the list. Before, a list of 20 or more leads could stop one lead short, because the limit left no room for the start fee.
+- Contractor leads: the emails are found on the contractor's website, and only their domain is checked. The earlier text promised a mailbox check, but Apify's servers cannot connect to mail servers, so no mailbox was ever confirmed. The new status `mx_only` means that the domain has a mail server. An email whose domain cannot receive mail is now marked as such.
+- Contractor leads: the default run limit is 5 minutes, not 20. The plugin asks for more time above about 100 leads.
+
 ## 1.3.2 (2026-12-23)
 
 - Every FuelMyAgent plugin now installs from one marketplace, `FuelMyAgent/fuelmyagent`. In Claude Code it takes one command: `claude plugin install local-business-leads --marketplace FuelMyAgent/fuelmyagent`. The README has the new steps for the Claude app (a link opens it with the marketplace filled in), Codex, GitHub Copilot CLI, Factory Droid and Augment too. A plugin installed as `local-business-leads@imzlab-local-leads` keeps working and updating. To switch, first run `claude plugin marketplace remove imzlab-local-leads`, which removes that copy, and then the new command. The server may ask you to sign in to Apify again.

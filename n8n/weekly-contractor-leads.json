@@ -51,7 +51,7 @@
         "maxTotalChargeUsd": 2,
         "authentication": "apifyApi"
       },
-      "notes": "Runs the Apify Actor muhammadafzal/contractor-lead-scraper. Edit businessType, location and maxResults in the JSON input. About USD 0.05 per lead that has a phone, website or email. Apify needs a maximum charge of at least USD 1.00 for this Actor."
+      "notes": "Runs the Apify Actor muhammadafzal/contractor-lead-scraper. Edit businessType, location and maxResults in the JSON input. About USD 0.05 per lead that has a phone, website or email. Set the maximum charge to maxResults x 0.05 + 0.01 or more, so that the start fee and every lead fit."
     },
     {
       "id": "5d47c6ad-0f19-4776-886e-0063985c6f20",

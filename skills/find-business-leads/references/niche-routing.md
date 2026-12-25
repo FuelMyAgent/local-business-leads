@@ -5,8 +5,8 @@ Pick the Actor from the user's niche and country with the first matching row. "A
 | # | User asks for | Country | Actor | Why |
 |---|---|---|---|---|
 | 1 | dentists, dental clinics, orthodontists, pediatric or cosmetic dentists, dental implants | any | `worldwide-dentist-scraper` | practice emails and specialties; several cities per run |
-| 2 | HVAC, air conditioning, AC repair, heating, furnace, duct cleaning, refrigeration | US and Canada (best), others with nulls | `contractor-lead-scraper` with `businessType: "HVAC Company"` or one of its HVAC specialties | website emails with mailbox check, social links, services, license number; only charged for leads with a contact detail |
-| 3 | plumbers, roofers, electricians (including solar, EV charger and generator installers), general contractors, landscapers, painters, pest control, or any other trade (`Custom`) | US and Canada (best) | `contractor-lead-scraper` | same enrichment; up to 50 cities per run; needs `callOptions.maxTotalChargeUsd` of at least 1.00 |
+| 2 | HVAC, air conditioning, AC repair, heating, furnace, duct cleaning, refrigeration | US and Canada (best), others with nulls | `contractor-lead-scraper` with `businessType: "HVAC Company"` or one of its HVAC specialties | website emails with a check of their domains, social links, services, license number; only charged for leads with a contact detail |
+| 3 | plumbers, roofers, electricians (including solar, EV charger and generator installers), general contractors, landscapers, painters, pest control, or any other trade (`Custom`) | US and Canada (best) | `contractor-lead-scraper` | same enrichment; up to 50 cities per run |
 | 4 | car dealerships, used car dealers, auto body shops, auto parts stores, motorcycle or RV dealers | US (checked), others untested | `auto-dealer-lead-scraper` | website email with a domain check, social links; one city per run, about 40 seconds per lead |
 | 5 | lawyers, attorneys and law firms of any practice area | US (tuned), others with weaker parsing | `lawyer-lead-scraper` | firm emails with a domain check, practice areas, social links; about 15 to 20 firms per city, about 30 seconds per lead |
 | 6 | real estate agents, brokers, property managers, mortgage lenders, home inspectors, title companies | US (checked), others through `countryCode` | `realtor-lead-scraper` | website emails (not verified) and social links; several cities per run, fast |
@@ -29,7 +29,7 @@ Pick the Actor from the user's niche and country with the first matching row. "A
   | law firms | USD 0.025 | about 6 | firm email with a domain check, practice areas, social links, attorney name on request |
   | real estate | USD 0.04 | 10 | website emails (not verified), social links |
   | dentists | USD 0.05 | 12.5 | practice email, specialties |
-  | contractors and HVAC | USD 0.05, free for leads with no contact detail | 12.5 | emails with a mailbox check, social links, services, license number, service areas |
+  | contractors and HVAC | USD 0.05, free for leads with no contact detail | 12.5 | emails with a check of their domains, social links, services, license number, service areas |
   | car dealers | USD 0.05 | 12.5 | website email with a domain check, social links |
 
   The niche Actor is the default for its niche, because a lead list is normally wanted with emails. Use `google-maps-scraper` at USD 0.004 per place instead when the user asks for the cheapest list or says names, phones, websites, addresses or ratings are enough. For a niche list over 20 rows, say the trade-off in one line (the two prices and what the higher one adds) and let the user choose. All the niche Actors except the contractor one charge for every lead, with or without an email, and several find an email for only a third to a half of the businesses: say so before a paid run.
