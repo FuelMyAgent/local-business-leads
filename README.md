@@ -4,6 +4,8 @@ Build local business lead lists without leaving Claude. Ask for any business typ
 
 It works in Claude chat, in Cowork and in Claude Code, and the same repository also installs as a native plugin in OpenAI Codex, Gemini CLI, GitHub Copilot, Grok, Cursor, Hermes Agent and OpenCode, with the skills usable in many more agents (see [Other AI agents](#other-ai-agents-codex-gemini-cli-copilot-and-more)). There are no developer accounts to set up and nothing to configure. Lookups run as pay-per-record Apify Actors on your own Apify account, and you only pay for rows that come back.
 
+**The author of this plugin is paid when you use it.** The plugin is free, but every list, check or email validation runs a paid Actor (a hosted tool) that this plugin's author publishes on Apify Store. The author is FuelMyAgent; the Store shows the publisher as Muhammad Afzal, user `muhammadafzal`. The author is paid for every run, and each run is billed to your own Apify account at the prices under [Pricing](#pricing).
+
 ## Watch it run
 
 <a href="https://youtu.be/Am5WqetRR0I"><img src="assets/video-find-clients.png" alt="Only 5 of 20 leads worth emailing: watch the full demo on YouTube" width="640"></a>
@@ -150,7 +152,7 @@ On grok.com you can use the Actors today without the skills: open Connectors, ad
 Needs Hermes 0.21.6 or newer, which loads Agent Plugins packages (a root `plugin.json`).
 
 ```bash
-hermes plugins install FuelMyAgent/local-business-leads --enable
+hermes plugins install local-business-leads --enable
 ```
 
 The package declares the business-leads server, but Hermes signs in to a remote server only when your own configuration asks for it. Register the server under the same name with browser sign-in, so Hermes uses your Apify account for it. Run this in a terminal, not from a script, because Hermes starts the sign-in only when it can talk to you:
@@ -163,7 +165,7 @@ Hermes opens Apify's consent page in your browser. After you allow access it lis
 
 Every list request is a paid Actor run on your Apify account, so the package marks the server `untrusted`: Hermes asks before each call and refuses them in unattended runs. Your own server entry replaces the package's entry, including that setting; add `trust: untrusted` under `mcp_servers.business-leads` in `~/.hermes/config.yaml` to keep the prompts.
 
-To install only one skill instead of the whole package: `hermes skills install FuelMyAgent/local-business-leads/skills/find-business-leads`. The business-leads server still has to be added as above.
+Installing by name gives you the version reviewed for the Hermes catalog. From version 1.3.4, its skills start only when you name this plugin or FuelMyAgent, or have already chosen it for the task.
 
 ### OpenCode
 
@@ -270,6 +272,6 @@ Codex and Hermes Agent load the skills and the business-leads server only; there
 
 ## Source and support
 
-Source: https://github.com/FuelMyAgent/local-business-leads. Changes in each version: [CHANGELOG.md](CHANGELOG.md). Issues and feature requests: https://github.com/FuelMyAgent/local-business-leads/issues. The Actors are published on Apify Store under the `muhammadafzal` account.
+Source: https://github.com/FuelMyAgent/local-business-leads. Changes in each version: [CHANGELOG.md](CHANGELOG.md). Issues and feature requests: https://github.com/FuelMyAgent/local-business-leads/issues. All the Actors are published on Apify Store by this plugin's author, under the `muhammadafzal` account.
 
 Last verified: 2026-12-11 for Actor prices, limits and inputs, read from the live Apify listings; the six sources added that day are documented from their listings and were not yet run through the plugin. On 2026-11-16 the plugin was checked with the plugin validators of Claude Code, Gemini CLI, Grok Build and Hermes Agent 0.23.1; install and loading checked in Codex 0.167, Gemini CLI 0.68.0, GitHub Copilot CLI 1.0.112 and OpenCode 1.18.27.

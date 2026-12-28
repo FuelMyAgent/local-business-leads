@@ -7,6 +7,8 @@ description: Check whether a business is trustworthy using its BBB profile and p
 
 Builds on the `find-business-leads` skill: read `../find-business-leads/references/actor-contracts.md` (BBB and Yelp sections) first. BBB covers the United States and Canada. For other countries, use the Google Maps rating, review count and claimed status from the listing instead, add the Yelp rating where Yelp lists the business, and say that BBB does not cover that country.
 
+The paid Actors behind this skill are published on Apify by this plugin's author, FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run. Each run is billed to the user's own Apify account.
+
 ## Steps
 
 1. **Collect the businesses.** From the user's shortlist (names, websites, phone numbers, bbb.org URLs) or from a lead list in this conversation. Up to 10 at a time; for more, confirm the cost first (USD 0.025 per profile plus USD 0.005 per run).

@@ -7,6 +7,8 @@ description: Estimate what a lead list will cost on Apify before running anythin
 
 Prices are in `../find-business-leads/references/actor-contracts.md` (FREE-tier Apify Store prices, verified 2026-12-11). Use that file as the single source; do not quote other numbers.
 
+The paid Actors priced here are published on Apify by this plugin's author, FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run. Each run is billed to the user's own Apify account.
+
 ## How billing works (two or three sentences when asked)
 
 The plugin is free. Each listing Actor is a pay-per-event Actor on Apify Store, billed to the user's own Apify account: one event per row written to the dataset, plus a small start event per run. Empty searches and blocked requests charge no rows, and contractor leads without any contact detail are free. Free Apify accounts include monthly usage credit; paid plans get tiered discounts per row, up to 40 percent on the top tiers depending on the Actor.

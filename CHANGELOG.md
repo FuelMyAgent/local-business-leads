@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.4 (2026-12-28)
+
+- The README and every skill now say who is paid: the author of this plugin publishes the paid Actors on Apify and is paid for every run.
+- Hermes Agent: the README installs the plugin by its catalog name, which gives you the version reviewed for the Hermes catalog.
+
 ## 1.3.3 (2026-12-25)
 
 - Contractor leads: small lists can now run on a small budget. The Actor's smallest accepted charge limit fell from USD 1.00 to USD 0.05005, and the plugin sets the limit from the size of the list. Before, a list of 20 or more leads could stop one lead short, because the limit left no room for the start fee.

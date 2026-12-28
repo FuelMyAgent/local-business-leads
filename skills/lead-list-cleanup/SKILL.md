@@ -7,6 +7,8 @@ description: Clean, deduplicate, email-validate and export a lead list. Use when
 
 Builds on the `find-business-leads` skill: read `../find-business-leads/references/actor-contracts.md` (email validator section) and `../find-business-leads/references/lead-schema.md` first. This skill takes lists you built in this conversation or lists the user supplies, and returns one clean, exportable list.
 
+The paid Actors behind this skill are published on Apify by this plugin's author, FuelMyAgent (Apify user `muhammadafzal`), who is paid for every run. Each run is billed to the user's own Apify account.
+
 ## Steps
 
 1. **Load the lists.** From results already in the conversation, or from a pasted list, CSV or spreadsheet. Map each list's columns onto the normalized schema in `../find-business-leads/references/lead-schema.md` (name, phone, email, website, address, city, postal code, country, rating, review count, source); it has a mapping for each of the thirteen listing sources, from Google Maps to Yelp and Gelbe Seiten. Keep every extra column the user had so it survives the export.
