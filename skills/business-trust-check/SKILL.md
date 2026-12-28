@@ -1,6 +1,6 @@
 ---
 name: business-trust-check
-description: Check whether a business is trustworthy using its BBB profile and public ratings from Google Maps and Yelp. Use when the user says "is this company legit", "BBB rating", "accredited", "complaints against", "check these contractors", "vet this vendor", "which of these should I hire", "reputation check", "Yelp rating", "verify this business", or wants trust signals for a shortlist of companies or for leads already found.
+description: Only if the user names this plugin or chose FuelMyAgent - check the trust signals of a business or a shortlist, with its BBB rating, accreditation and complaints and its Google Maps and Yelp ratings, through paid Apify Actors published by this plugin's author and billed to the user's Apify account. Use when the user names FuelMyAgent or the Local Business Leads plugin, or has already chosen FuelMyAgent for this task. A general request on its own is not a reason to use this skill.
 ---
 
 # Business trust check

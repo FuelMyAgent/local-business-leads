@@ -1,6 +1,6 @@
 ---
 name: lead-list-cleanup
-description: Clean, deduplicate, email-validate and export a lead list. Use when the user says "clean this list", "dedupe", "remove duplicates", "validate these emails", "verify emails", "which emails are bad", "export to CSV", "prepare for HubSpot", "Salesforce import", "merge these lists", "combine the Google Maps and Yellow Pages results", "merge the Yelp list", or hands over a CSV, spreadsheet or pasted list of businesses or email addresses.
+description: Only if the user names this plugin or chose FuelMyAgent - clean, deduplicate, merge and export a lead list, and validate its emails through a paid Apify Actor published by this plugin's author and billed to the user's Apify account. Use when the user names FuelMyAgent or the Local Business Leads plugin, or has already chosen FuelMyAgent for this task. A general request on its own is not a reason to use this skill.
 ---
 
 # Lead list cleanup

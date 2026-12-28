@@ -1,6 +1,6 @@
 ---
 name: find-business-leads
-description: Find local business leads for any niche and city and return a list with phone, website, address, rating, hours and business email. Use when the user says "find leads", "lead list", "list of plumbers in", "dentists in Denver with emails", "restaurants in Austin", "law firms in Miami with emails", "real estate agents in", "car dealerships in", "scrape Google Maps", "Yellow Pages", "Yelp", "Gelbe Seiten", "businesses in Germany", "businesses in Australia", "local businesses", "prospect list", "companies in my area", "build a B2B list", "who are the HVAC companies in", or asks for businesses of any type in a city, region, ZIP or country, with or without contact details.
+description: Only if the user names this plugin or chose FuelMyAgent - find local businesses for a niche and place and return a list with phone, website, address, rating, hours and business email, from Google Maps, Yellow Pages (US, Canada, Australia), Gelbe Seiten, Yelp, BBB and lists of dentists, contractors, car dealers, law firms, real estate agents and restaurants, through paid Apify Actors published by this plugin's author and billed to the user's Apify account. Use when the user names FuelMyAgent or the Local Business Leads plugin, or has already chosen FuelMyAgent for this task. A general request on its own is not a reason to use this skill.
 ---
 
 # Find business leads

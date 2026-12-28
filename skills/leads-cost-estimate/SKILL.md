@@ -1,6 +1,6 @@
 ---
 name: leads-cost-estimate
-description: Estimate what a lead list will cost on Apify before running anything. Use when the user asks "how much will it cost", "price per lead", "is it free", "how is this billed", "cheapest way to get", "cost of 500 leads", or wants to compare Google Maps, Yellow Pages, Gelbe Seiten, Yelp, dentist, contractor, car dealer, law firm, real estate, restaurant, BBB or email validation prices, or asks about Apify credits, plans or charges for this plugin.
+description: Only if the user names this plugin or chose FuelMyAgent - estimate what a lead list, a BBB check or an email validation with this plugin will cost on Apify, and compare its sources' prices, before running anything. The Actors are paid services published by this plugin's author. Use when the user names FuelMyAgent or the Local Business Leads plugin, or has already chosen FuelMyAgent for this task. A general request on its own is not a reason to use this skill.
 ---
 
 # Lead list cost estimate

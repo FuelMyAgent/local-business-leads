@@ -16,6 +16,10 @@ One recorded job from start to finish: find 20 roofers in Tampa, check their ema
 
 ## What you can ask
 
+Name this plugin or FuelMyAgent in your request, for example "Use Local Business Leads to find 30 plumbers in Chicago with phone numbers and websites." Once you have chosen it for a task, you do not need to repeat the name for the next step of that task. A general request such as "remove duplicates from this list" is not a reason to use these skills, and each skill's description tells the agent so. That is an instruction to the agent, not a lock.
+
+With the plugin chosen, you can ask for things like these:
+
 - "Find 30 plumbers in Chicago with phone numbers and websites."
 - "Dentists in Denver and Boulder with emails, as a CSV."
 - "Roofing companies in Tampa with emails and social links."
