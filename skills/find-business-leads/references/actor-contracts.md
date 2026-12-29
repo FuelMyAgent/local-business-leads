@@ -142,7 +142,7 @@ Key-value record `OUTPUT`: `status` (`DATA` | `EMPTY` | `BLOCKED` | `REJECTED` |
 
 ## Car dealers and auto businesses: `auto-dealer-lead-scraper`
 
-Price: USD 0.050001 per lead, start USD 0.006251 per GB (2 GB default, so USD 0.0125). One search per run: one `location` (required), so start one run per city. `maxResults` 1 to 500 (default 50); one Google Maps search lists about 120 places. **Charged whether or not an email was found.** Slow: leads are enriched and saved one at a time, about 40 seconds per lead (3 leads took about 2 minutes). Pass `callOptions.timeout` of about 45 seconds per requested lead plus 120 (for example 1250 for 25 leads); when less than two minutes of run time remain the run stops cleanly and keeps every saved lead.
+Price: USD 0.050001 per lead, start USD 0.006251 (one event). One search per run: one `location` (required), so start one run per city. `maxResults` 1 to 500 (default 50); one Google Maps search lists about 120 places. **Charged whether or not an email was found.** Slow: leads are enriched and saved one at a time, about 40 seconds per lead (3 leads took about 2 minutes). Pass `callOptions.timeout` of about 45 seconds per requested lead plus 120 (for example 1250 for 25 leads); when less than two minutes of run time remain the run stops cleanly and keeps every saved lead.
 
 Input:
 ```json
@@ -416,7 +416,7 @@ Price table (FREE tier):
 | `realtor-lead-scraper` | USD 0.040001 | USD 0.006251 | one run holds several locations |
 | `worldwide-dentist-scraper` | USD 0.05 | USD 0.005 | one run holds several locations |
 | `contractor-lead-scraper` | USD 0.05, only for leads with a phone, website or email | USD 0.00005 | one per trade, up to 50 locations |
-| `auto-dealer-lead-scraper` | USD 0.050001 | USD 0.0125 | one per city |
+| `auto-dealer-lead-scraper` | USD 0.050001 | USD 0.006251 | one per city |
 | `email-address-validator` | USD 0.001501 | USD 0.006251 | one per 10,000 addresses |
 
 Examples on the FREE tier: 20 Google Maps places ≈ USD 0.086; 100 Google Maps places in 2 queries ≈ USD 0.41; 25 contractor or HVAC leads ≈ USD 1.25; 30 dentists ≈ USD 1.505; 40 restaurants with reviews ≈ USD 0.166; 25 car dealers ≈ USD 1.26; 20 law firms ≈ USD 0.50; 40 real estate leads ≈ USD 1.61; 60 Yellow Pages US listings ≈ USD 0.69; 60 Yellow Pages Canada listings ≈ USD 0.31; 20 Yellow Pages Australia listings ≈ USD 0.11; 20 Gelbe Seiten businesses with contact data ≈ USD 0.185; 30 Yelp businesses ≈ USD 0.13; 10 BBB profiles ≈ USD 0.255; validating 200 emails ≈ USD 0.31.

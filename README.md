@@ -214,7 +214,7 @@ Two ready-made n8n workflows use the same lead Actors: a form that saves Google 
 
 ## Pricing
 
-The plugin itself is free. Each row is billed by Apify on your account at the Actor's pay-per-event price. Prices below are the Apify Store prices on the FREE tier as of 2026-12-11. Paid Apify plans get a discount, empty or blocked searches charge no rows, and contractor leads with no phone, website or email are free. The other niche sources charge for every lead, whether or not its website shows an email.
+The plugin itself is free. Each row is billed by Apify on your account at the Actor's pay-per-event price. Prices below are the Apify Store prices on the FREE tier as of 2026-12-29. Paid Apify plans get a discount, empty or blocked searches charge no rows, and contractor leads with no phone, website or email are free. The other niche sources charge for every lead, whether or not its website shows an email.
 
 | Source | Per row | Per run start | Example |
 |---|---|---|---|
@@ -230,7 +230,7 @@ The plugin itself is free. Each row is billed by Apify on your account at the Ac
 | Real estate (with emails) | USD 0.04 | USD 0.006 | 40 leads: about USD 1.61 |
 | Dentists (with emails) | USD 0.05 | USD 0.005 | 30 dentists: about USD 1.51 |
 | Contractors (with emails and checks) | USD 0.05 | USD 0.0001 | 25 roofers: about USD 1.25 |
-| Car dealers (with emails) | USD 0.05 | USD 0.013 | 25 dealers: about USD 1.26 |
+| Car dealers (with emails) | USD 0.05 | USD 0.006 | 25 dealers: about USD 1.26 |
 | Email validation | USD 0.0015 | USD 0.006 | 1,000 addresses: about USD 1.51 |
 
 Before anything estimated above USD 0.50, Claude tells you the estimate and asks before running. Ask "what will this cost" to get an estimate without running anything.
@@ -276,4 +276,4 @@ Codex and Hermes Agent load the skills and the business-leads server only; there
 
 Source: https://github.com/FuelMyAgent/local-business-leads. Changes in each version: [CHANGELOG.md](CHANGELOG.md). Issues and feature requests: https://github.com/FuelMyAgent/local-business-leads/issues. All the Actors are published on Apify Store by this plugin's author, under the `muhammadafzal` account.
 
-Last verified: 2026-12-11 for Actor prices, limits and inputs, read from the live Apify listings; the six sources added that day are documented from their listings and were not yet run through the plugin. On 2026-11-16 the plugin was checked with the plugin validators of Claude Code, Gemini CLI, Grok Build and Hermes Agent 0.23.1; install and loading checked in Codex 0.167, Gemini CLI 0.68.0, GitHub Copilot CLI 1.0.112 and OpenCode 1.18.27.
+Last verified: 2026-12-29 for Actor prices and 2026-12-11 for limits and inputs, read from the live Apify listings; the six sources added on 2026-12-11 are documented from their listings and were not yet run through the plugin. On 2026-11-16 the plugin was checked with the plugin validators of Claude Code, Gemini CLI, Grok Build and Hermes Agent 0.23.1; install and loading checked in Codex 0.167, Gemini CLI 0.68.0, GitHub Copilot CLI 1.0.112 and OpenCode 1.18.27.

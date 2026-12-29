@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.6 (2026-12-29)
+
+- Car dealer leads: the start fee fell from about USD 0.013 to USD 0.006 per run, because the Actor needs less memory since 2026-12-28. The price table and the README use the new fee. A list of 25 dealers still costs about USD 1.26.
+- Every other price was read again on Apify on 2026-12-29 and has not changed.
+
 ## 1.3.5 (2026-12-29)
 
 - Lists where every business must have a phone number or a website now come back complete more often. Google Maps lists some places without one, so the plugin orders 5 places more than you asked for (a quarter more for lists over 20), shows only the ones that have it, and says how many had none. Before, "5 coffee shops with phone numbers" could end with 3.
