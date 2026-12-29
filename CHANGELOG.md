@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.5 (2026-12-29)
+
+- Lists where every business must have a phone number or a website now come back complete more often. Google Maps lists some places without one, so the plugin orders 5 places more than you asked for (a quarter more for lists over 20), shows only the ones that have it, and says how many had none. Before, "5 coffee shops with phone numbers" could end with 3.
+- This holds for Google Maps and the restaurant Actor. The lead Actors with emails, which cost more per row, get no extra rows. A cost estimate asked for in advance counts the extra rows.
+- The README shows the full demo video at the top.
+
 ## 1.3.4 (2026-12-28)
 
 - The README and every skill now say who is paid: the author of this plugin publishes the paid Actors on Apify and is paid for every run.

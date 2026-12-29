@@ -15,7 +15,7 @@ The plugin is free. Each listing Actor is a pay-per-event Actor on Apify Store, 
 
 ## Estimate
 
-1. Route the request with `../find-business-leads/references/niche-routing.md` and count rows per Actor.
+1. Route the request with `../find-business-leads/references/niche-routing.md` and count rows per Actor. When every row must have a phone number or a website, count the extra rows that `find-business-leads` orders from Google Maps and the restaurant Actor: 5, or a quarter for lists over 20.
 2. Runs per Actor, from the price table's "Runs needed" column: one run for Google Maps (up to 200 searches fit), one per trade for the contractor Actor (up to 50 cities fit), one run for dentists, law firms and real estate (several cities fit), one per city for car dealers, one per search for restaurants, Gelbe Seiten and BBB, one run for Yellow Pages USA, Canada and Australia and for Yelp (several terms and cities fit), one per batch of up to 10,000 addresses for the validator.
 3. Cost per Actor = runs × start fee + rows × per-row price.
 4. Present a small table (Actor, rows, runs, per row, subtotal) and the total as "about USD X". Say that the real charge is lower when the source lists fewer businesses than requested.

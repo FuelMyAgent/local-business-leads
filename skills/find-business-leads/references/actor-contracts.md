@@ -8,7 +8,7 @@ Run options (`memory`, `timeout`, `maxTotalChargeUsd`) go in the tool's `callOpt
 
 ## Shared rules
 
-- `maxResults` is the spending control. Always set it to the number the user asked for, never leave the default.
+- `maxResults` is the spending control. Always set it to the number the user asked for, plus the extra rows of the step "Size the run" when every row must have a phone number or a website. Never leave the default.
 - Google Maps lists about 120 places for one search. Asking for more from one search rarely adds rows; split the area into several cities, ZIP codes or neighbourhoods instead.
 - Several Actors fill in a default place when the location field is omitted (BBB: Phoenix, AZ; Yellow Pages Canada: Toronto, ON; real estate: Miami, FL). Always send the location the user asked for.
 - A search that finds nothing charges only the start event. Blocked requests never charge a record.
@@ -45,7 +45,7 @@ Input, one business type in several cities:
 }
 ```
 - `searchQueries`: each entry is one search. Without `locations`, write "<business type> in <place>". With `locations`, write the business type only: every query is searched in every location as "<query> in <location>". `maxResults` applies per search.
-- `maxTotalResults`: cap on places saved across all searches (0 means no cap beyond `maxResults` per search). Set it to the total the user asked for whenever a run has more than one search.
+- `maxTotalResults`: cap on places saved across all searches (0 means no cap beyond `maxResults` per search). Set it to the total you want, extra rows included, whenever a run has more than one search.
 - `startUrls`: optional Google Maps search URLs, as `[{"url": "https://www.google.com/maps/search/plumbers+in+Denver+CO"}]`. Single place pages are not supported.
 - `countryCode`: `us`, `gb`, `ca`, `au`, `de`, `fr`, `es`, `it`, `jp`, `br`, `in`, `mx`. `languageCode`: `en`, `es`, `fr`, `de`, `it`, `pt`, `ja`, `ko`, `zh-CN`.
 - `locationCoords`: optional "lat,lng" string; when set, keep only the business type in the query for exact targeting.
