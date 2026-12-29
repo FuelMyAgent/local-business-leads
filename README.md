@@ -1,18 +1,18 @@
 # Local Business Leads: Google Maps, Yellow Pages & BBB inside Claude
 
+## Watch it run
+
+https://github.com/user-attachments/assets/585ef2f3-6c4b-421a-b1f6-eb2fb2301f1c
+
+**[How to Find Clients With Claude (Full Demo, Under $2)](https://youtu.be/Am5WqetRR0I)**: 5 minutes, also on YouTube.
+
+One recorded job from start to finish: find 20 roofers in Tampa, check their emails, look eight of them up on the BBB and write a first email to the five worth contacting. It was recorded on December 23, 2026 in Claude on the web, with four of this plugin's Actors added as a custom connector and named in the prompts; the plugin's own skills were not used. The lookups cost about USD 1.17 on the recording account, or about USD 1.27 at Apify's free-plan prices.
+
 Build local business lead lists without leaving Claude. Ask for any business type in any city, region or ZIP code and the plugin returns a table with phone, website, address, opening hours, rating and review count, plus business emails for dentists, contractors, law firms, real estate agents and car dealers. It draws on **Google Maps (any niche, 12 countries), Yellow Pages USA, Canada and Australia, Gelbe Seiten for Germany, Yelp and BBB profiles**, dedicated dentist, contractor, car dealer, law firm, real estate and restaurant lists, and an email validator for cleaning the list before outreach.
 
 It works in Claude chat, in Cowork and in Claude Code, and the same repository also installs as a native plugin in OpenAI Codex, Gemini CLI, GitHub Copilot, Grok, Cursor, Hermes Agent and OpenCode, with the skills usable in many more agents (see [Other AI agents](#other-ai-agents-codex-gemini-cli-copilot-and-more)). There are no developer accounts to set up and nothing to configure. Lookups run as pay-per-record Apify Actors on your own Apify account, and you only pay for rows that come back.
 
 **The author of this plugin is paid when you use it.** The plugin is free, but every list, check or email validation runs a paid Actor (a hosted tool) that this plugin's author publishes on Apify Store. The author is FuelMyAgent; the Store shows the publisher as Muhammad Afzal, user `muhammadafzal`. The author is paid for every run, and each run is billed to your own Apify account at the prices under [Pricing](#pricing).
-
-## Watch it run
-
-<a href="https://youtu.be/Am5WqetRR0I"><img src="assets/video-find-clients.png" alt="Only 5 of 20 leads worth emailing: watch the full demo on YouTube" width="640"></a>
-
-**[How to Find Clients With Claude (Full Demo, Under $2)](https://youtu.be/Am5WqetRR0I)**: 5 minutes, on YouTube from December 26, 2026, 10:00 AM US Eastern.
-
-One recorded job from start to finish: find 20 roofers in Tampa, check their emails, look eight of them up on the BBB and write a first email to the five worth contacting. It was recorded on December 23, 2026 in Claude on the web, with four of this plugin's Actors added as a custom connector and named in the prompts; the plugin's own skills were not used. The lookups cost about USD 1.17 on the recording account, or about USD 1.27 at Apify's free-plan prices.
 
 ## What you can ask
 
