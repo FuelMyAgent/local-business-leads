@@ -1,6 +1,6 @@
 # Niche and country routing
 
-Pick the Actor from the user's niche and country with the first matching row. "Actor" names the tool to call on the business-leads MCP server.
+Pick the Actor from the user's niche and country with the first matching row. "Actor" is the Actor slug; its full name is `muhammadafzal/<slug>`, and the skill's section "How to start an Actor" says which tool starts it.
 
 | # | User asks for | Country | Actor | Why |
 |---|---|---|---|---|
